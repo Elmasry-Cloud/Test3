@@ -1,0 +1,8 @@
+.ProductsDetails {
+}
+
+.pro.inCart .btn {
+  color: white !important;
+  background-color: var(--main_color);
+  pointer-events: none;
+}
